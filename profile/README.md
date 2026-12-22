@@ -3,6 +3,11 @@
 A personal task manager, in the style of Microsoft To Do, whose data does not
 depend on anyone's central service.
 
+<p>
+  <img src="https://raw.githubusercontent.com/todo-alternative/windows-app/main/screenshots/task.png" width="72%" alt="The Windows app: the lists, My Day, and the details of a task">
+  <img src="https://raw.githubusercontent.com/todo-alternative/.github/main/profile/iphone.webp" width="22%" alt="My Day on an iPhone">
+</p>
+
 - **Your tasks stay on your devices.** Each app keeps its tasks locally and
   works offline.
 - **Sync through storage you control.** Devices sync through an S3-compatible
